@@ -19,7 +19,7 @@ This project performs Exploratory Data Analysis (EDA) to understand data pattern
 * Seaborn
 * Plotly
 
---- EDA Techniques
+- EDA Techniques
 
 * Data Cleaning
 * Handling Missing Values
@@ -30,7 +30,7 @@ This project performs Exploratory Data Analysis (EDA) to understand data pattern
 
 ---
 
-## 📈 Visualizations
+ Visualizations
 
 * Line Chart
 * Bar Chart
@@ -42,7 +42,7 @@ This project performs Exploratory Data Analysis (EDA) to understand data pattern
 
 ---
 
-## ▶️ How to Use
+ How to Use
 
 1. Click the **Open in Colab** button above
 2. Run all cells
@@ -50,13 +50,13 @@ This project performs Exploratory Data Analysis (EDA) to understand data pattern
 
 ---
 
-## 📌 Note
+ Note
 
 This project is created for learning and practice purposes.
 
 ---
 
-## 🔥 Stay Tuned
+ Stay Tuned
 
 More projects coming soon. 🚀
 
